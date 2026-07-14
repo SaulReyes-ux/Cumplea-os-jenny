@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños | Para el amor de mi vida</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ===== OVERLAY DE TRANSICIÓN ===== -->
+    <div id="transition-overlay"></div>
+
+    <!-- Pantalla inicial: Vela -->
+    <div id="inicio" class="screen active">
+        <div class="candle-container">
+            <div class="candle-wrapper">
+                <div class="candle">
+                    <div class="flame" id="flame">
+                        <div class="flame-glow"></div>
+                    </div>
+                    <div class="wax-drip"></div>
+                    <div class="candle-body"></div>
+                </div>
+                <p class="instruction">Toque la vela para comenzar</p>
+            </div>
+        </div>
+        <div class="inicial-text">
+            <span class="line"></span>
+            <p>Para ti, mi amor</p>
+            <span class="line"></span>
+        </div>
+        <div class="floating-hearts" id="floatingHearts"></div>
+    </div>
+
+    <!-- Pantalla de celebración -->
+    <div id="celebracion" class="screen">
+        <div class="celebration-container">
+            <div class="gold-line"></div>
+            <h1 class="birthday-title">Feliz Cumpleaños</h1>
+            <div class="gold-line"></div>
+            <p class="birthday-message">Que este nuevo año de vida<br>esté lleno de luz y momentos inolvidables</p>
+            <div class="romantic-quote" id="romanticQuote">
+                <span class="quote-mark">"</span>
+                <p class="quote-text">Eres la razón por la que<br>cada día vale la pena</p>
+                <span class="quote-mark">"</span>
+            </div>
+            <button id="verFotos" class="btn-elegant">Ver recuerdos</button>
+        </div>
+        <div id="particles-container"></div>
+    </div>
+
+    <!-- Carrusel 2D - Estilo Cartas -->
+    <div id="carrusel" class="screen">
+        <div class="carousel-2d-container">
+            <div class="carousel-header">
+                <span class="gold-line-small"></span>
+                <h2>Nuestros Momentos</h2>
+                <span class="gold-line-small"></span>
+            </div>
+            
+            <div class="carousel-2d-wrapper" id="carouselWrapper">
+                <div class="carousel-2d" id="carousel2d">
+                    <!-- Las cartas se generarán con JavaScript -->
+                </div>
+            </div>
+
+            <!-- Leyenda -->
+            <div class="carousel-caption" id="carouselCaption">
+                <span class="caption-heart">♥</span>
+                <p class="caption-text" id="captionText">El día que te conocí, supe que eras especial</p>
+                <span class="caption-heart">♥</span>
+            </div>
+
+            <div class="carousel-controls">
+                <button class="carousel-btn-2d prev" id="prevBtn2d">‹</button>
+                <div class="carousel-counter" id="counter">01 / 06</div>
+                <button class="carousel-btn-2d next" id="nextBtn2d">›</button>
+            </div>
+
+            <button id="volverInicio" class="btn-back">Volver</button>
+        </div>
+    </div>
+
+    <!-- Audio -->
+    <audio id="musicaFondo" loop preload="auto">
+        <source src="fotos/Ojitos bonitos.mp3" type="audio/mpeg">
+        Tu navegador no soporta audio.
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
